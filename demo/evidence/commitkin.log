@@ -1,0 +1,317 @@
+Commitkin App 2043789, check 151687383131, commitkin/demo-fluentd PR 1
+Base 8397a10153df2e7aa87a496574a7567d21e30da4 = fluent/fluentd 99c7074fcdcc05b89328516881564ef8d0a3dba0
+Head 579936e4e6e48d4e86d4f0ffcb808d1ec4c4f73b = fluent/fluentd e4b162d6b984024e2966558e7db95733949bcc96
+Proposed merge 990384d729bb85fdfebed306ad4b886698668249 has the same tree as the head.
+Consumer commitkin/demo-fluent-plugin-s3 ac326d96a13a9cfdcea6a65b5f6f6d76827a4436
+Source fluent/fluent-plugin-s3 87f9eab02258826fedf7037c3245c6505d57e881
+Ruby image ruby:3.4.8-bookworm@sha256:414d93f64867bcb587aefa61cb77141a2464f0bb9cff30a05044c6341c0a9450
+Reconstructed lockfile. Command bundle exec rake test (Minitest wrapper, isolated test-unit process)
+Actions run 49299405895, job 151687409109. Network disabled during tests.
+Excerpts from gem installation through each test summary. CI timestamps, workflow setup and Rake backtraces omitted.
+
+--- Base ---
+Successfully installed fluentd-1.19.0
+1 gem installed
+Resolving dependencies...
+Using fluentd 1.19.0 (was 1.20.0) from source at `/tmp/commitkin-gem-20261214-1-nqg2zh/gems/fluentd-1.19.0` and installing its executables
+Bundle complete! 12 Gemfile dependencies, 57 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+COMMITKIN_BUNDLE {"installed":"a7248bea17c61a914777771467019876a15a868f0495c91c95fda063676647ba","dependencies":"5e62a7ea6cefa49df2d44bb6c6c155619edb3114bbc14c2840614ed405dc93c9","artifact":"a7248bea17c61a914777771467019876a15a868f0495c91c95fda063676647ba"}
+COMMITKIN_TEST_START
+/usr/local/bin/ruby demo/replay.rb
+Run options: --seed 62482
+
+# Running:
+
+Loaded suite test/test_in_s3
+Started
+S3InputTest: 
+  test_decompression_size_limit[limit_gzip]:		/work/lib/fluent/plugin/in_s3.rb:509: warning: literal string will be frozen in the future (run with --debug-frozen-string-literal for more information)
+/tmp/commitkin-gem-20261214-1-nqg2zh/gems/fluentd-1.19.0/lib/fluent/log.rb:581: warning: literal string will be frozen in the future (run with --debug-frozen-string-literal for more information)
+.: (0.325562)
+  test_decompression_size_limit[limit_text]:		/work/lib/fluent/plugin/in_s3.rb:538: warning: literal string will be frozen in the future (run with --debug-frozen-string-literal for more information)
+/tmp/commitkin-gem-20261214-1-nqg2zh/gems/fluentd-1.19.0/lib/fluent/log.rb:581: warning: literal string will be frozen in the future (run with --debug-frozen-string-literal for more information)
+.: (0.113398)
+  test_decompression_size_limit[limit_gzip_command1]:	/work/lib/fluent/plugin/in_s3.rb:538: warning: literal string will be frozen in the future (run with --debug-frozen-string-literal for more information)
+/tmp/commitkin-gem-20261214-1-nqg2zh/gems/fluentd-1.19.0/lib/fluent/log.rb:581: warning: literal string will be frozen in the future (run with --debug-frozen-string-literal for more information)
+.: (0.118163)
+  test_decompression_size_limit[limit_gzip_command2]:	/work/lib/fluent/plugin/in_s3.rb:468: warning: literal string will be frozen in the future (run with --debug-frozen-string-literal for more information)
+/tmp/commitkin-gem-20261214-1-nqg2zh/gems/fluentd-1.19.0/lib/fluent/log.rb:581: warning: literal string will be frozen in the future (run with --debug-frozen-string-literal for more information)
+.: (0.117914)
+  test_decompression_size_limit[normal_gzip_command]:	/work/lib/fluent/plugin/in_s3.rb:468: warning: literal string will be frozen in the future (run with --debug-frozen-string-literal for more information)
+.: (0.134670)
+
+Finished in 0.810619453 seconds.
+-------------------------------------------------------------------------------
+5 tests, 6 assertions, 0 failures, 0 errors, 0 pendings, 0 omissions, 0 notifications
+100% passed
+-------------------------------------------------------------------------------
+6.17 tests/s, 7.40 assertions/s
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, fluentd-1.19.0, json-3.1.0, test-unit-3.7.8
+installed /usr/local/bundle/gems/yajl-ruby-1.4.4, Yajl defined=true, features=["/usr/local/bundle/gems/yajl-ruby-1.4.4/lib/yajl/yajl.so", "/usr/local/bundle/gems/yajl-ruby-1.4.4/lib/yajl.rb"]
+Not loaded: fluent/load.rb
+1a44ee0c5b30f035f2b53f89503219452b75892f18186a36c8fd4e8d0035edb1  /tmp/commitkin-gem-20261214-1-nqg2zh/gems/fluentd-1.19.0/lib/fluent/config/literal_parser.rb
+Not loaded: fluent/compat/exec_util.rb
+Not loaded: fluent/plugin/in_forward.rb
+Not loaded: fluent/plugin/in_unix.rb
+2ce872b443c520729dcf13f0d547a503200b62641c84871485b8e1503959da2d  /tmp/commitkin-gem-20261214-1-nqg2zh/gems/fluentd-1.19.0/lib/fluent/plugin/parser_json.rb
+Not loaded: fluent/version.rb
+9ff36884bb047e45cd8e0827937fef1d8f4bb58166a1e70a80ed2318b0e181de  /tmp/commitkin-gem-20261214-1-nqg2zh/gems/fluentd-1.19.0/lib/fluent/test.rb
+058e200db5e13b5eb0aabd86b359b1583de25a1253165f63fee61cba6955117d  /work/lib/fluent/plugin/in_s3.rb
+Fluentd loaded 146 files, tree SHA256=44f676a5b071d67869df6ef7c22f2f7d10e2a151b22153141f1d8aca51823013
+test SHA256=eab5f2408f376669ede9828c49294081931e3a37c7b2de3fa45996fda760dcba
+gem build epoch=315619200
+.
+
+Finished in 1.544410s, 0.6475 runs/s, 1.9425 assertions/s.
+
+1 runs, 3 assertions, 0 failures, 0 errors, 0 skips
+
+--- Candidate ---
+Successfully installed fluentd-1.19.0
+1 gem installed
+Resolving dependencies...
+Using fluentd 1.19.0 (was 1.20.0) from source at `/tmp/commitkin-gem-20261214-1-ahtj3m/gems/fluentd-1.19.0` and installing its executables
+Bundle complete! 12 Gemfile dependencies, 57 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+COMMITKIN_BUNDLE {"installed":"b148529b1273d52a70a91db99e2d9d7626ffb58901b95ffcca28da9c155db142","dependencies":"5e62a7ea6cefa49df2d44bb6c6c155619edb3114bbc14c2840614ed405dc93c9","artifact":"b148529b1273d52a70a91db99e2d9d7626ffb58901b95ffcca28da9c155db142"}
+COMMITKIN_TEST_START
+/usr/local/bin/ruby demo/replay.rb
+Run options: --seed 1171
+
+# Running:
+
+Loaded suite test/test_in_s3
+Started
+S3InputTest: 
+  test_decompression_size_limit[limit_gzip]:		E
+===============================================================================
+Error: test_decompression_size_limit[limit_gzip](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+     703:         }
+     704:       ]
+     705:     }
+  => 706:     message = Struct::StubMessage.new(1, 1, Yajl.dump(body))
+     707:     @sqs_poller.get_messages(anything, anything) do |config, stats|
+     708:       config.before_request.call(stats) if config.before_request
+     709:       stats.request_count += 1
+===============================================================================
+: (0.219362)
+  test_decompression_size_limit[limit_text]:		E
+===============================================================================
+Error: test_decompression_size_limit[limit_text](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+     703:         }
+     704:       ]
+     705:     }
+  => 706:     message = Struct::StubMessage.new(1, 1, Yajl.dump(body))
+     707:     @sqs_poller.get_messages(anything, anything) do |config, stats|
+     708:       config.before_request.call(stats) if config.before_request
+     709:       stats.request_count += 1
+===============================================================================
+: (0.010524)
+  test_decompression_size_limit[limit_gzip_command1]:	E
+===============================================================================
+Error: test_decompression_size_limit[limit_gzip_command1](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+     703:         }
+     704:       ]
+     705:     }
+  => 706:     message = Struct::StubMessage.new(1, 1, Yajl.dump(body))
+     707:     @sqs_poller.get_messages(anything, anything) do |config, stats|
+     708:       config.before_request.call(stats) if config.before_request
+     709:       stats.request_count += 1
+===============================================================================
+: (0.014682)
+  test_decompression_size_limit[limit_gzip_command2]:	E
+===============================================================================
+Error: test_decompression_size_limit[limit_gzip_command2](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+     703:         }
+     704:       ]
+     705:     }
+  => 706:     message = Struct::StubMessage.new(1, 1, Yajl.dump(body))
+     707:     @sqs_poller.get_messages(anything, anything) do |config, stats|
+     708:       config.before_request.call(stats) if config.before_request
+     709:       stats.request_count += 1
+===============================================================================
+: (0.014561)
+  test_decompression_size_limit[normal_gzip_command]:	E
+===============================================================================
+Error: test_decompression_size_limit[normal_gzip_command](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+     703:         }
+     704:       ]
+     705:     }
+  => 706:     message = Struct::StubMessage.new(1, 1, Yajl.dump(body))
+     707:     @sqs_poller.get_messages(anything, anything) do |config, stats|
+     708:       config.before_request.call(stats) if config.before_request
+     709:       stats.request_count += 1
+===============================================================================
+: (0.029043)
+
+Finished in 0.289683684 seconds.
+-------------------------------------------------------------------------------
+5 tests, 0 assertions, 0 failures, 5 errors, 0 pendings, 0 omissions, 0 notifications
+0% passed
+-------------------------------------------------------------------------------
+17.26 tests/s, 0.00 assertions/s
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, fluentd-1.19.0, json-3.1.0, test-unit-3.7.8
+installed /usr/local/bundle/gems/yajl-ruby-1.4.4, Yajl defined=false, features=[]
+Not loaded: fluent/load.rb
+c4826ae84e500b1a852afc47dece7ed9fb6a0398a9fbf03613d531a7be1c33a4  /tmp/commitkin-gem-20261214-1-ahtj3m/gems/fluentd-1.19.0/lib/fluent/config/literal_parser.rb
+Not loaded: fluent/compat/exec_util.rb
+Not loaded: fluent/plugin/in_forward.rb
+Not loaded: fluent/plugin/in_unix.rb
+f59cd5398f484b38a7cd24482bf316f069528444210d989a3fc6f2e9fa49f962  /tmp/commitkin-gem-20261214-1-ahtj3m/gems/fluentd-1.19.0/lib/fluent/plugin/parser_json.rb
+Not loaded: fluent/version.rb
+9ff36884bb047e45cd8e0827937fef1d8f4bb58166a1e70a80ed2318b0e181de  /tmp/commitkin-gem-20261214-1-ahtj3m/gems/fluentd-1.19.0/lib/fluent/test.rb
+058e200db5e13b5eb0aabd86b359b1583de25a1253165f63fee61cba6955117d  /work/lib/fluent/plugin/in_s3.rb
+Fluentd loaded 147 files, tree SHA256=2b8e7549ca17729de4b5a72ecc6a91742c4cf2eeade1bb6990a7f39c2529ddf7
+test SHA256=eab5f2408f376669ede9828c49294081931e3a37c7b2de3fa45996fda760dcba
+gem build epoch=315619200
+F
+
+Finished in 1.017431s, 0.9829 runs/s, 2.9486 assertions/s.
+
+  1) Failure:
+Replay#test_s3_size_limit_cases [demo/replay.rb:12]:
+Error: test_decompression_size_limit[limit_gzip](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+Error: test_decompression_size_limit[limit_text](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+Error: test_decompression_size_limit[limit_gzip_command1](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+Error: test_decompression_size_limit[limit_gzip_command2](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+Error: test_decompression_size_limit[normal_gzip_command](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+
+
+1 runs, 3 assertions, 1 failures, 0 errors, 0 skips
+
+--- Candidate retry ---
+Successfully installed fluentd-1.19.0
+1 gem installed
+Resolving dependencies...
+Using fluentd 1.19.0 (was 1.20.0) from source at `/tmp/commitkin-gem-20261214-1-9e2ikc/gems/fluentd-1.19.0` and installing its executables
+Bundle complete! 12 Gemfile dependencies, 57 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+COMMITKIN_BUNDLE {"installed":"b148529b1273d52a70a91db99e2d9d7626ffb58901b95ffcca28da9c155db142","dependencies":"5e62a7ea6cefa49df2d44bb6c6c155619edb3114bbc14c2840614ed405dc93c9","artifact":"b148529b1273d52a70a91db99e2d9d7626ffb58901b95ffcca28da9c155db142"}
+COMMITKIN_TEST_START
+/usr/local/bin/ruby demo/replay.rb
+Run options: --seed 62408
+
+# Running:
+
+Loaded suite test/test_in_s3
+Started
+S3InputTest: 
+  test_decompression_size_limit[limit_gzip]:		E
+===============================================================================
+Error: test_decompression_size_limit[limit_gzip](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+     703:         }
+     704:       ]
+     705:     }
+  => 706:     message = Struct::StubMessage.new(1, 1, Yajl.dump(body))
+     707:     @sqs_poller.get_messages(anything, anything) do |config, stats|
+     708:       config.before_request.call(stats) if config.before_request
+     709:       stats.request_count += 1
+===============================================================================
+: (0.221181)
+  test_decompression_size_limit[limit_text]:		E
+===============================================================================
+Error: test_decompression_size_limit[limit_text](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+     703:         }
+     704:       ]
+     705:     }
+  => 706:     message = Struct::StubMessage.new(1, 1, Yajl.dump(body))
+     707:     @sqs_poller.get_messages(anything, anything) do |config, stats|
+     708:       config.before_request.call(stats) if config.before_request
+     709:       stats.request_count += 1
+===============================================================================
+: (0.011146)
+  test_decompression_size_limit[limit_gzip_command1]:	E
+===============================================================================
+Error: test_decompression_size_limit[limit_gzip_command1](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+     703:         }
+     704:       ]
+     705:     }
+  => 706:     message = Struct::StubMessage.new(1, 1, Yajl.dump(body))
+     707:     @sqs_poller.get_messages(anything, anything) do |config, stats|
+     708:       config.before_request.call(stats) if config.before_request
+     709:       stats.request_count += 1
+===============================================================================
+: (0.014845)
+  test_decompression_size_limit[limit_gzip_command2]:	E
+===============================================================================
+Error: test_decompression_size_limit[limit_gzip_command2](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+     703:         }
+     704:       ]
+     705:     }
+  => 706:     message = Struct::StubMessage.new(1, 1, Yajl.dump(body))
+     707:     @sqs_poller.get_messages(anything, anything) do |config, stats|
+     708:       config.before_request.call(stats) if config.before_request
+     709:       stats.request_count += 1
+===============================================================================
+: (0.014027)
+  test_decompression_size_limit[normal_gzip_command]:	E
+===============================================================================
+Error: test_decompression_size_limit[normal_gzip_command](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+     703:         }
+     704:       ]
+     705:     }
+  => 706:     message = Struct::StubMessage.new(1, 1, Yajl.dump(body))
+     707:     @sqs_poller.get_messages(anything, anything) do |config, stats|
+     708:       config.before_request.call(stats) if config.before_request
+     709:       stats.request_count += 1
+===============================================================================
+: (0.029854)
+
+Finished in 0.291594355 seconds.
+-------------------------------------------------------------------------------
+5 tests, 0 assertions, 0 failures, 5 errors, 0 pendings, 0 omissions, 0 notifications
+0% passed
+-------------------------------------------------------------------------------
+17.15 tests/s, 0.00 assertions/s
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, fluentd-1.19.0, json-3.1.0, test-unit-3.7.8
+installed /usr/local/bundle/gems/yajl-ruby-1.4.4, Yajl defined=false, features=[]
+Not loaded: fluent/load.rb
+c4826ae84e500b1a852afc47dece7ed9fb6a0398a9fbf03613d531a7be1c33a4  /tmp/commitkin-gem-20261214-1-9e2ikc/gems/fluentd-1.19.0/lib/fluent/config/literal_parser.rb
+Not loaded: fluent/compat/exec_util.rb
+Not loaded: fluent/plugin/in_forward.rb
+Not loaded: fluent/plugin/in_unix.rb
+f59cd5398f484b38a7cd24482bf316f069528444210d989a3fc6f2e9fa49f962  /tmp/commitkin-gem-20261214-1-9e2ikc/gems/fluentd-1.19.0/lib/fluent/plugin/parser_json.rb
+Not loaded: fluent/version.rb
+9ff36884bb047e45cd8e0827937fef1d8f4bb58166a1e70a80ed2318b0e181de  /tmp/commitkin-gem-20261214-1-9e2ikc/gems/fluentd-1.19.0/lib/fluent/test.rb
+058e200db5e13b5eb0aabd86b359b1583de25a1253165f63fee61cba6955117d  /work/lib/fluent/plugin/in_s3.rb
+Fluentd loaded 147 files, tree SHA256=2b8e7549ca17729de4b5a72ecc6a91742c4cf2eeade1bb6990a7f39c2529ddf7
+test SHA256=eab5f2408f376669ede9828c49294081931e3a37c7b2de3fa45996fda760dcba
+gem build epoch=315619200
+F
+
+Finished in 1.021316s, 0.9791 runs/s, 2.9374 assertions/s.
+
+  1) Failure:
+Replay#test_s3_size_limit_cases [demo/replay.rb:12]:
+Error: test_decompression_size_limit[limit_gzip](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+Error: test_decompression_size_limit[limit_text](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+Error: test_decompression_size_limit[limit_gzip_command1](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+Error: test_decompression_size_limit[limit_gzip_command2](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+Error: test_decompression_size_limit[normal_gzip_command](S3InputTest): NameError: uninitialized constant S3InputTest::Yajl
+test/test_in_s3.rb:706:in 'S3InputTest#test_decompression_size_limit'
+
+
+1 runs, 3 assertions, 1 failures, 0 errors, 0 skips
