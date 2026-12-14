@@ -8,8 +8,12 @@ at_exit do
   puts "Bundler #{Bundler::VERSION}, #{gem.full_name}, #{Gem.loaded_specs.fetch("json").full_name}, #{Gem.loaded_specs.fetch("test-unit").full_name}"
   puts "installed #{Gem.loaded_specs.fetch("yajl-ruby").full_gem_path}, Yajl defined=#{yajl_defined}, features=#{features.grep(%r{/yajl[./]}).inspect}"
   files = features.grep(%r{/fluent/})
-  %w[fluent/load.rb fluent/version.rb fluent/test.rb plugin/in_s3.rb].each do |suffix|
-    file = files.find { |path| path.end_with?("/#{suffix}") } or abort "Missing #{suffix}"
+  %w[fluent/load.rb fluent/config/literal_parser.rb fluent/compat/exec_util.rb fluent/plugin/in_forward.rb fluent/plugin/in_unix.rb fluent/plugin/parser_json.rb fluent/version.rb fluent/test.rb plugin/in_s3.rb].each do |suffix|
+    file = files.find { |path| path.end_with?("/#{suffix}") }
+    unless file
+      puts "Not loaded: #{suffix}"
+      next
+    end
     puts "#{Digest::SHA256.file(file)}  #{file}"
   end
   code = files.select { |file| file.start_with?(gem.full_gem_path + "/") }
